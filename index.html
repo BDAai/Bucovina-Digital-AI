@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bucovina Digital AI — Marketing Inteligent cu AI</title>
+<link rel="icon" type="image/png" href="bucovina-digital-ai-favicon.png">
+<style>
+body{margin:0;font-family:'Lato',sans-serif;background:#0b1728;color:#fff;line-height:1.5;}
+header{text-align:center;padding:60px 20px;}
+svg{width:160px;height:auto;margin-bottom:10px;}
+h1{font-family:'Montserrat',sans-serif;font-size:32px;margin:10px 0;}
+.btn{display:inline-block;background:#FFA500;color:#0b111a;font-weight:700;text-decoration:none;
+padding:14px 24px;border-radius:999px;margin-top:16px;}
+section{padding:40px 20px;max-width:700px;margin:auto;}
+h2{text-align:center;color:#00B894;font-family:'Montserrat',sans-serif;font-size:24px;}
+.card{background:#10263e;padding:20px;border-radius:16px;margin:14px 0;}
+footer{text-align:center;padding:20px;color:#a0b9ce;font-size:14px;border-top:1px solid rgba(255,255,255,.1);}
+</style>
+</head>
+<body>
+<header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+<defs><linearGradient id="gradAI" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#0047AB"/><stop offset="100%" stop-color="#00B894"/></linearGradient>
+<linearGradient id="gradAccent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#FFA500"/><stop offset="100%" stop-color="#FFC04D"/></linearGradient></defs>
+<g transform="translate(10,40) scale(0.8)">
+<circle cx="20" cy="40" r="6" fill="url(#gradAI)"/>
+<circle cx="60" cy="20" r="6" fill="url(#gradAI)"/>
+<circle cx="100" cy="40" r="6" fill="url(#gradAI)"/>
+<circle cx="60" cy="60" r="6" fill="url(#gradAI)"/>
+<circle cx="60" cy="40" r="5" fill="url(#gradAccent)"/>
+<path d="M20 40 L60 20 L100 40 L60 60 Z" fill="none" stroke="url(#gradAI)" stroke-width="2"/>
+<path d="M20 40 L60 40 L100 40" fill="none" stroke="url(#gradAccent)" stroke-width="1.5"/>
+</g>
+<text x="150" y="95" font-family="Montserrat" font-weight="700" font-size="42" fill="url(#gradAI)">Bucovina Digital</text>
+<text x="150" y="140" font-family="Montserrat" font-weight="700" font-size="38" fill="url(#gradAccent)">AI</text>
+</svg>
+<h1>Marketing Inteligent cu AI</h1>
+<p>Creștem vizibilitatea afacerii tale cu <strong>strategii digitale</strong> susținute de <strong>Inteligență Artificială</strong>.</p>
+<a class="btn" href="javascript:void(0)" onclick="openPopup()">Începe acum</a>
+</header>
+<section><h2>Serviciile Noastre</h2>
+<div class="card"><h3>Optimizare SEO</h3><p>Audit tehnic și conținut cu suport AI.</p></div>
+<div class="card"><h3>Social Media</h3><p>Strategii și automatizări cu generare de conținut AI.</p></div>
+<div class="card"><h3>Conținut AI</h3><p>Texte, articole și reclame scrise de inteligență artificială.</p></div>
+<div class="card"><h3>Automatizare</h3><p>CRM, email flows, rapoarte și procese digitale AI.</p></div>
+</section>
+<section><h2>Despre Noi</h2>
+<p style="text-align:center;">Bucovina Digital AI este o agenție de marketing digital care folosește inteligența artificială pentru a crește vizibilitatea afacerii tale.</p>
+</section>
+<section><h2>Ce spun clienții noștri</h2>
+<div class="card"><p>„Site-ul nostru a urcat rapid în topul rezultatelor.” — Andrei M.</p></div>
+<div class="card"><p>„O echipă profesionistă care ne-a dus online la nivelul următor.” — Ioana P.</p></div>
+</section>
+<footer>© <span id="year"></span> Bucovina Digital AI • Marketing Inteligent cu AI</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<!-- ========== POPUP CONTACT — GLASS STYLE ========== -->
+<style>
+.popup-overlay{position:fixed;inset:0;background:rgba(0,8,20,0.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+display:none;align-items:center;justify-content:center;z-index:9999;}
+.popup-box{position:relative;background:rgba(15,35,60,0.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.15);box-shadow:0 0 30px rgba(0,183,148,0.3);border-radius:22px;max-width:850px;width:90%;
+padding:25px 20px 35px;animation:popupFade .35s ease;}
+@keyframes popupFade{from{opacity:0;transform:scale(0.9);}to{opacity:1;transform:scale(1);}}
+.popup-close{position:absolute;top:15px;right:20px;font-size:26px;color:#FFA500;cursor:pointer;transition:transform .2s;}
+.popup-close:hover{transform:scale(1.2);}
+.popup-title{font-family:'Montserrat';font-size:30px;color:#00B894;text-align:center;margin-bottom:20px;text-shadow:0 0 10px rgba(0,184,148,0.4);}
+.popup-iframe{width:100%;height:600px;border:none;border-radius:16px;background:rgba(0,20,40,0.7);}
+.popup-btn{display:inline-block;background:linear-gradient(90deg,#FFA500,#FFC04D);color:#0b111a;font-weight:700;
+text-decoration:none;padding:12px 28px;border-radius:999px;margin-top:18px;box-shadow:0 6px 20px rgba(0,0,0,0.25);}
+@media(max-width:600px){.popup-iframe{height:500px;}.popup-title{font-size:24px;}}
+</style>
+
+<div class="popup-overlay" id="popupForm">
+  <div class="popup-box">
+    <span class="popup-close" onclick="closePopup()">✖</span>
+    <h2 class="popup-title">Contactează-ne</h2>
+    <iframe class="popup-iframe" src="https://docs.google.com/forms/d/e/1FAIpQLScko2acwbjfehWjGMnE0sXnQHormSqcBt8HmIBBYjV4C1TGFw/viewform?embedded=true">
+    </iframe>
+    <div style="text-align:center;">
+      <a class="popup-btn" href="mailto:bucovina.digital.ai@gmail.com">Trimite-ne un email direct</a>
+    </div>
+  </div>
+</div>
+
+<script>
+function openPopup(){document.getElementById('popupForm').style.display='flex';}
+function closePopup(){document.getElementById('popupForm').style.display='none';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePopup();});
+</script>
+</body></html>
